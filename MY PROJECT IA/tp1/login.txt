@@ -1,0 +1,1495 @@
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+============================================================
+Timestamp: 2026-10-28 18:20:27
+Event: Normal Traffic
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.50
+ - destination_ip: 10.0.0.50
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 2
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 500
+
+RULES TRIGGERED:
+No rules triggered - Normal traffic
+
+RISK SCORE: 0/100
+DECISION: LOW RISK - Log and monitor
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+============================================================
+Timestamp: 2026-10-28 18:20:27
+Event: Port Scanning Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.100
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 25
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 64
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious port access: 22
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 95/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+============================================================
+Timestamp: 2026-10-28 18:20:27
+Event: SSH Brute Force
+
+FACTS OBSERVED:
+ - source_ip: 203.0.113.45
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 8
+ - packet_size: 200
+
+RULES TRIGGERED:
+WARNING: Known malicious IP detected
+WARNING: SSH brute force attempt detected
+WARNING: Suspicious port access: 22
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 150/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-10-28 19:00:38
+Event: Normal Traffic
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.50
+ - destination_ip: 10.0.0.50
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 2
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 500
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: Hello, welcome to our website
+
+RULES TRIGGERED:
+No rules triggered - Normal traffic
+
+RISK SCORE: 0/100
+DECISION: LOW RISK - Log and monitor
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-10-28 19:00:38
+Event: Port Scanning Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.100
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 25
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 64
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious port access: 22
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 95/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-10-28 19:00:38
+Event: SSH Brute Force
+
+FACTS OBSERVED:
+ - source_ip: 203.0.113.45
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 8
+ - packet_size: 200
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Known malicious IP detected
+WARNING: SSH brute force attempt detected
+WARNING: Suspicious port access: 22
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 150/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-10-28 19:00:38
+Event: DNS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.150
+ - destination_ip: 10.0.0.53
+ - destination_port: 53
+ - protocol: UDP
+ - connection_attempts: 150
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 512
+ - dns_queries: 150
+ - outbound_bytes: 5000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious DNS query flood detected
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 110/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-10-28 19:00:38
+Event: Data Exfiltration
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.80
+ - destination_ip: 198.51.100.20
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 1400
+ - dns_queries: 5
+ - outbound_bytes: 15000000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Possible data exfiltration detected
+
+RISK SCORE: 50/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-10-28 19:00:38
+Event: XSS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.90
+ - destination_ip: 10.0.0.80
+ - destination_port: 80
+ - protocol: TCP
+ - connection_attempts: 3
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 800
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: <script>alert('XSS')</script>
+
+RULES TRIGGERED:
+WARNING: Possible XSS attack detected
+
+RISK SCORE: 50/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:03:53
+Event: Normal Traffic
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.50
+ - destination_ip: 10.0.0.50
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 2
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 500
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: Hello, welcome to our website
+ - source_is_trusted: True
+ - business_hours: True
+ - asset_criticality: low
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+No rules triggered - Normal traffic
+
+RISK SCORE: 0/100
+DECISION: LOW RISK - Log and monitor
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:03:53
+Event: Port Scanning Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.100
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 25
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 64
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: False
+ - asset_criticality: medium
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious port access: 22
+WARNING: Unusual remote access outside business hours
+WARNING: Target is a medium-priority asset
+WARNING: Unexpected port access for this destination server
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:03:53
+Event: SSH Brute Force
+
+FACTS OBSERVED:
+ - source_ip: 203.0.113.45
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 8
+ - packet_size: 200
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: False
+ - asset_criticality: high
+ - expected_ports: [443]
+
+RULES TRIGGERED:
+WARNING: Known malicious IP detected
+WARNING: SSH brute force attempt detected
+WARNING: Suspicious port access: 22
+WARNING: Suspicious login activity outside business hours
+WARNING: Target is a critical asset - increased security priority
+WARNING: Unexpected port access for this destination server
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:03:53
+Event: DNS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.150
+ - destination_ip: 10.0.0.53
+ - destination_port: 53
+ - protocol: UDP
+ - connection_attempts: 150
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 512
+ - dns_queries: 150
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: True
+ - asset_criticality: high
+ - expected_ports: [53]
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious DNS query flood detected
+WARNING: Target is a critical asset - increased security priority
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:03:53
+Event: Data Exfiltration
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.80
+ - destination_ip: 198.51.100.20
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 1400
+ - dns_queries: 5
+ - outbound_bytes: 15000000
+ - http_payload: 
+ - source_is_trusted: True
+ - business_hours: True
+ - asset_criticality: high
+ - expected_ports: [443]
+
+RULES TRIGGERED:
+WARNING: Possible data exfiltration detected
+WARNING: Target is a critical asset - increased security priority
+
+RISK SCORE: 65/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:03:53
+Event: XSS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.90
+ - destination_ip: 10.0.0.80
+ - destination_port: 80
+ - protocol: TCP
+ - connection_attempts: 3
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 800
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: <script>alert('XSS')</script>
+ - source_is_trusted: False
+ - business_hours: True
+ - asset_criticality: medium
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+WARNING: Possible XSS attack detected
+WARNING: Target is a medium-priority asset
+
+RISK SCORE: 55/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:06
+Event: Normal Traffic
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.50
+ - destination_ip: 10.0.0.50
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 2
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 500
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: Hello, welcome to our website
+
+RULES TRIGGERED:
+No rules triggered - Normal traffic
+
+RISK SCORE: 0/100
+DECISION: LOW RISK - Log and monitor
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:06
+Event: Port Scanning Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.100
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 25
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 64
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious port access: 22
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 95/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:06
+Event: SSH Brute Force
+
+FACTS OBSERVED:
+ - source_ip: 203.0.113.45
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 8
+ - packet_size: 200
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Known malicious IP detected
+WARNING: SSH brute force attempt detected
+WARNING: Suspicious port access: 22
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 150/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:06
+Event: DNS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.150
+ - destination_ip: 10.0.0.53
+ - destination_port: 53
+ - protocol: UDP
+ - connection_attempts: 150
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 512
+ - dns_queries: 150
+ - outbound_bytes: 5000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious DNS query flood detected
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 110/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:06
+Event: Data Exfiltration
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.80
+ - destination_ip: 198.51.100.20
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 1400
+ - dns_queries: 5
+ - outbound_bytes: 15000000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Possible data exfiltration detected
+
+RISK SCORE: 50/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:06
+Event: XSS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.90
+ - destination_ip: 10.0.0.80
+ - destination_port: 80
+ - protocol: TCP
+ - connection_attempts: 3
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 800
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: <script>alert('XSS')</script>
+
+RULES TRIGGERED:
+WARNING: Possible XSS attack detected
+
+RISK SCORE: 50/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:11
+Event: Normal Traffic
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.50
+ - destination_ip: 10.0.0.50
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 2
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 500
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: Hello, welcome to our website
+
+RULES TRIGGERED:
+No rules triggered - Normal traffic
+
+RISK SCORE: 0/100
+DECISION: LOW RISK - Log and monitor
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:11
+Event: Port Scanning Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.100
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 25
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 64
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious port access: 22
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 95/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:11
+Event: SSH Brute Force
+
+FACTS OBSERVED:
+ - source_ip: 203.0.113.45
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 8
+ - packet_size: 200
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Known malicious IP detected
+WARNING: SSH brute force attempt detected
+WARNING: Suspicious port access: 22
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 150/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:11
+Event: DNS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.150
+ - destination_ip: 10.0.0.53
+ - destination_port: 53
+ - protocol: UDP
+ - connection_attempts: 150
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 512
+ - dns_queries: 150
+ - outbound_bytes: 5000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious DNS query flood detected
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 110/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:11
+Event: Data Exfiltration
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.80
+ - destination_ip: 198.51.100.20
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 1400
+ - dns_queries: 5
+ - outbound_bytes: 15000000
+ - http_payload: 
+
+RULES TRIGGERED:
+WARNING: Possible data exfiltration detected
+
+RISK SCORE: 50/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:11:11
+Event: XSS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.90
+ - destination_ip: 10.0.0.80
+ - destination_port: 80
+ - protocol: TCP
+ - connection_attempts: 3
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 800
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: <script>alert('XSS')</script>
+
+RULES TRIGGERED:
+WARNING: Possible XSS attack detected
+
+RISK SCORE: 50/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:12:43
+Event: Normal Traffic
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.50
+ - destination_ip: 10.0.0.50
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 2
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 500
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: Hello, welcome to our website
+ - source_is_trusted: True
+ - business_hours: True
+ - asset_criticality: low
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+No rules triggered - Normal traffic
+
+RISK SCORE: 0/100
+DECISION: LOW RISK - Log and monitor
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:12:43
+Event: Port Scanning Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.100
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 25
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 64
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: False
+ - asset_criticality: medium
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious port access: 22
+WARNING: Unusual remote access outside business hours
+WARNING: Target is a medium-priority asset
+WARNING: Unexpected port access for this destination server
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:12:43
+Event: SSH Brute Force
+
+FACTS OBSERVED:
+ - source_ip: 203.0.113.45
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 8
+ - packet_size: 200
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: False
+ - asset_criticality: high
+ - expected_ports: [443]
+
+RULES TRIGGERED:
+WARNING: Known malicious IP detected
+WARNING: SSH brute force attempt detected
+WARNING: Suspicious port access: 22
+WARNING: Suspicious login activity outside business hours
+WARNING: Target is a critical asset - increased security priority
+WARNING: Unexpected port access for this destination server
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:12:43
+Event: DNS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.150
+ - destination_ip: 10.0.0.53
+ - destination_port: 53
+ - protocol: UDP
+ - connection_attempts: 150
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 512
+ - dns_queries: 150
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: True
+ - asset_criticality: high
+ - expected_ports: [53]
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious DNS query flood detected
+WARNING: Target is a critical asset - increased security priority
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:12:43
+Event: Data Exfiltration
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.80
+ - destination_ip: 198.51.100.20
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 1400
+ - dns_queries: 5
+ - outbound_bytes: 15000000
+ - http_payload: 
+ - source_is_trusted: True
+ - business_hours: True
+ - asset_criticality: high
+ - expected_ports: [443]
+
+RULES TRIGGERED:
+WARNING: Possible data exfiltration detected
+WARNING: Target is a critical asset - increased security priority
+
+RISK SCORE: 65/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:12:43
+Event: XSS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.90
+ - destination_ip: 10.0.0.80
+ - destination_port: 80
+ - protocol: TCP
+ - connection_attempts: 3
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 800
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: <script>alert('XSS')</script>
+ - source_is_trusted: False
+ - business_hours: True
+ - asset_criticality: medium
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+WARNING: Possible XSS attack detected
+WARNING: Target is a medium-priority asset
+
+RISK SCORE: 55/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:13:44
+Event: Normal Traffic
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.50
+ - destination_ip: 10.0.0.50
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 2
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 500
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: Hello, welcome to our website
+ - source_is_trusted: True
+ - business_hours: True
+ - asset_criticality: low
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+No rules triggered - Normal traffic
+
+RISK SCORE: 0/100
+DECISION: LOW RISK - Log and monitor
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:13:44
+Event: Port Scanning Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.100
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 25
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 64
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: False
+ - asset_criticality: medium
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious port access: 22
+WARNING: Unusual remote access outside business hours
+WARNING: Target is a medium-priority asset
+WARNING: Unexpected port access for this destination server
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:13:44
+Event: SSH Brute Force
+
+FACTS OBSERVED:
+ - source_ip: 203.0.113.45
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 8
+ - packet_size: 200
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: False
+ - asset_criticality: high
+ - expected_ports: [443]
+
+RULES TRIGGERED:
+WARNING: Known malicious IP detected
+WARNING: SSH brute force attempt detected
+WARNING: Suspicious port access: 22
+WARNING: Suspicious login activity outside business hours
+WARNING: Target is a critical asset - increased security priority
+WARNING: Unexpected port access for this destination server
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:13:44
+Event: DNS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.150
+ - destination_ip: 10.0.0.53
+ - destination_port: 53
+ - protocol: UDP
+ - connection_attempts: 150
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 512
+ - dns_queries: 150
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: True
+ - asset_criticality: high
+ - expected_ports: [53]
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious DNS query flood detected
+WARNING: Target is a critical asset - increased security priority
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:13:44
+Event: Data Exfiltration
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.80
+ - destination_ip: 198.51.100.20
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 1400
+ - dns_queries: 5
+ - outbound_bytes: 15000000
+ - http_payload: 
+ - source_is_trusted: True
+ - business_hours: True
+ - asset_criticality: high
+ - expected_ports: [443]
+
+RULES TRIGGERED:
+WARNING: Possible data exfiltration detected
+WARNING: Target is a critical asset - increased security priority
+
+RISK SCORE: 65/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:13:44
+Event: XSS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.90
+ - destination_ip: 10.0.0.80
+ - destination_port: 80
+ - protocol: TCP
+ - connection_attempts: 3
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 800
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: <script>alert('XSS')</script>
+ - source_is_trusted: False
+ - business_hours: True
+ - asset_criticality: medium
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+WARNING: Possible XSS attack detected
+WARNING: Target is a medium-priority asset
+
+RISK SCORE: 55/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:14:08
+Event: Normal Traffic
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.50
+ - destination_ip: 10.0.0.50
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 2
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 500
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: Hello, welcome to our website
+ - source_is_trusted: True
+ - business_hours: True
+ - asset_criticality: low
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+No rules triggered - Normal traffic
+
+RISK SCORE: 0/100
+DECISION: LOW RISK - Log and monitor
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:14:08
+Event: Port Scanning Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.100
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 25
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 64
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: False
+ - asset_criticality: medium
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious port access: 22
+WARNING: Unusual remote access outside business hours
+WARNING: Target is a medium-priority asset
+WARNING: Unexpected port access for this destination server
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:14:08
+Event: SSH Brute Force
+
+FACTS OBSERVED:
+ - source_ip: 203.0.113.45
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 8
+ - packet_size: 200
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: False
+ - asset_criticality: high
+ - expected_ports: [443]
+
+RULES TRIGGERED:
+WARNING: Known malicious IP detected
+WARNING: SSH brute force attempt detected
+WARNING: Suspicious port access: 22
+WARNING: Suspicious login activity outside business hours
+WARNING: Target is a critical asset - increased security priority
+WARNING: Unexpected port access for this destination server
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:14:08
+Event: DNS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.150
+ - destination_ip: 10.0.0.53
+ - destination_port: 53
+ - protocol: UDP
+ - connection_attempts: 150
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 512
+ - dns_queries: 150
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: True
+ - asset_criticality: high
+ - expected_ports: [53]
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious DNS query flood detected
+WARNING: Target is a critical asset - increased security priority
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:14:08
+Event: Data Exfiltration
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.80
+ - destination_ip: 198.51.100.20
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 1400
+ - dns_queries: 5
+ - outbound_bytes: 15000000
+ - http_payload: 
+ - source_is_trusted: True
+ - business_hours: True
+ - asset_criticality: high
+ - expected_ports: [443]
+
+RULES TRIGGERED:
+WARNING: Possible data exfiltration detected
+WARNING: Target is a critical asset - increased security priority
+
+RISK SCORE: 65/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-04 22:14:08
+Event: XSS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.90
+ - destination_ip: 10.0.0.80
+ - destination_port: 80
+ - protocol: TCP
+ - connection_attempts: 3
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 800
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: <script>alert('XSS')</script>
+ - source_is_trusted: False
+ - business_hours: True
+ - asset_criticality: medium
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+WARNING: Possible XSS attack detected
+WARNING: Target is a medium-priority asset
+
+RISK SCORE: 55/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-11 20:50:16
+Event: Normal Traffic
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.50
+ - destination_ip: 10.0.0.50
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 2
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 500
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: Hello, welcome to our website
+ - source_is_trusted: True
+ - business_hours: True
+ - asset_criticality: low
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+No rules triggered - Normal traffic
+
+RISK SCORE: 0/100
+DECISION: LOW RISK - Log and monitor
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-11 20:50:16
+Event: Port Scanning Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.100
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 25
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 64
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: False
+ - asset_criticality: medium
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious port access: 22
+WARNING: Unusual remote access outside business hours
+WARNING: Target is a medium-priority asset
+WARNING: Unexpected port access for this destination server
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-11 20:50:16
+Event: SSH Brute Force
+
+FACTS OBSERVED:
+ - source_ip: 203.0.113.45
+ - destination_ip: 10.0.0.50
+ - destination_port: 22
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 8
+ - packet_size: 200
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: False
+ - asset_criticality: high
+ - expected_ports: [443]
+
+RULES TRIGGERED:
+WARNING: Known malicious IP detected
+WARNING: SSH brute force attempt detected
+WARNING: Suspicious port access: 22
+WARNING: Suspicious login activity outside business hours
+WARNING: Target is a critical asset - increased security priority
+WARNING: Unexpected port access for this destination server
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-11 20:50:16
+Event: DNS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.2.150
+ - destination_ip: 10.0.0.53
+ - destination_port: 53
+ - protocol: UDP
+ - connection_attempts: 150
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 512
+ - dns_queries: 150
+ - outbound_bytes: 5000
+ - http_payload: 
+ - source_is_trusted: False
+ - business_hours: True
+ - asset_criticality: high
+ - expected_ports: [53]
+
+RULES TRIGGERED:
+WARNING: Port scanning behavior detected
+WARNING: Suspicious DNS query flood detected
+WARNING: Target is a critical asset - increased security priority
+WARNING: MULTIPLE THREATS: High priority investigation needed
+
+RISK SCORE: 100/100
+DECISION: HIGH RISK - Immediate investigation required
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-11 20:50:16
+Event: Data Exfiltration
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.80
+ - destination_ip: 198.51.100.20
+ - destination_port: 443
+ - protocol: TCP
+ - connection_attempts: 5
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 1400
+ - dns_queries: 5
+ - outbound_bytes: 15000000
+ - http_payload: 
+ - source_is_trusted: True
+ - business_hours: True
+ - asset_criticality: high
+ - expected_ports: [443]
+
+RULES TRIGGERED:
+WARNING: Possible data exfiltration detected
+WARNING: Target is a critical asset - increased security priority
+
+RISK SCORE: 65/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
+
+============================================================
+AI CYBERSECURITY - EXPERT SYSTEM LOG
+Timestamp: 2026-11-11 20:50:16
+Event: XSS Attack
+
+FACTS OBSERVED:
+ - source_ip: 192.168.1.90
+ - destination_ip: 10.0.0.80
+ - destination_port: 80
+ - protocol: TCP
+ - connection_attempts: 3
+ - time_period: 60_seconds
+ - failed_logins: 0
+ - packet_size: 800
+ - dns_queries: 5
+ - outbound_bytes: 5000
+ - http_payload: <script>alert('XSS')</script>
+ - source_is_trusted: False
+ - business_hours: True
+ - asset_criticality: medium
+ - expected_ports: [80, 443]
+
+RULES TRIGGERED:
+WARNING: Possible XSS attack detected
+WARNING: Target is a medium-priority asset
+
+RISK SCORE: 55/100
+DECISION: MEDIUM RISK - Send to security analyst
+============================================================
